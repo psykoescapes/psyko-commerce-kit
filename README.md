@@ -1,6 +1,8 @@
 # PSYKO Creator Commerce Kit
 
-An open-source checkout for independent artists and developers on BNB Smart Chain. A creator can sell music, software licences, event tickets and bookable services for a BEP-20 token. Buyers pay from their own wallet, and the money goes straight to the creator and collaborators. A wallet signature then unlocks downloads, with no accounts and no passwords.
+An open-source checkout infrastructure for independent artists and developers on BNB Smart Chain. Creators can sell music, software licences, event tickets and bookable services using a BEP-20 token.
+
+Buyers transact directly from their wallets, with payments settled on-chain to creators and collaborators. Wallet-based signature verification unlocks digital downloads without accounts or passwords.
 
 It runs in production at [psykovsky.com](https://psykovsky.com) for the PSYKO token.
 
